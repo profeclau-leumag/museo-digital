@@ -1,83 +1,580 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <link type="text/css" rel="stylesheet" href="style.css"/>
-  </head>
-  <body>
-<nav>
-  <h2>Intel 4004</h2>
-  <a href="#historia">Historia</a>
-  <a href="#datos">Características</a>
-  <a href="#importancia">Importancia</a>
-</nav>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Museo digital sobre la historia del Intel 4004, el primer microprocesador comercialmente disponible.">
+    <meta name="author" content="Museo Digital del Curso">
+    <title>Intel 4004 | El nacimiento del microprocesador</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
 
-<header>
-  <a href="../../index.html">← Volver al museo</a>
-<span>Cuadro 17 · Pensamiento Computacional</span>
-  <div class="chip">4004</div>
-  <h1>Intel 4004</h1>
-  <p>Uno de los primeros microprocesadores de la historia.</p>
-</header>
+<body>
 
-<section id="historia">
-  <h2>🕰️ Historia</h2>
-  <p>
-    El Intel 4004 fue creado por Intel y presentado en 1971.
-    Fue desarrollado originalmente para la empresa japonesa
-    Busicom y su proyecto de una calculadora electrónica.
-  </p>
-</section>
+    <a class="salto-contenido" href="#contenido">
+        Saltar al contenido principal
+    </a>
 
-<section id="datos">
-  <h2>⚙️ Características</h2>
+    <header class="encabezado" id="inicio">
+        <nav class="navegacion" aria-label="Navegación principal">
 
-  <div class="cards">
+            <a class="logo" href="#inicio">INTEL 4004</a>
 
-    <div class="card">
-      <h3>📅 Año</h3>
-      <p>1971</p>
-    </div>
+            <ul class="menu">
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#creacion">Creación</a></li>
+                <li><a href="#funcionamiento">Funcionamiento</a></li>
+                <li><a href="#legado">Legado</a></li>
+                <li><a href="#fuentes">Fuentes</a></li>
+            </ul>
 
-    <div class="card">
-      <h3>🔢 Bits</h3>
-      <p>4 bits</p>
-    </div>
+        </nav>
 
-    <div class="card">
-      <h3>⚡ Velocidad</h3>
-      <p>740 kHz</p>
-    </div>
+        <section class="portada" aria-labelledby="titulo-principal">
 
-    <div class="card">
-      <h3>🔬 Transistores</h3>
-      <p>≈ 2.300</p>
-    </div>
+            <div class="portada-texto">
+                <p class="etiqueta">MUSEO DIGITAL · HISTORIA DE LA TECNOLOGÍA</p>
 
-  </div>
-</section>
+                <h1 id="titulo-principal">
+                    INTEL <span>4004</span>
+                </h1>
 
-<section id="importancia">
-  <h2>💡 ¿Por qué es importante?</h2>
+                <h2>El nacimiento del microprocesador</h2>
 
-  <p>
-    El Intel 4004 demostró que era posible colocar un
-    procesador en un solo chip. Esto ayudó a comenzar
-    el desarrollo de los microprocesadores modernos.
-  </p>
-</section>
+                <p>
+                    En 1971, un pequeño chip cambió el rumbo de la informática.
+                    Descubre cómo comenzó una nueva era en la historia de
+                    los computadores.
+                </p>
 
-<section class="curiosidad">
-  <h2>🤓 Dato curioso</h2>
-  <p>
-    El Intel 4004 fue creado pensando en una calculadora,
-    pero terminó siendo muy importante para la historia
-    de la informática.
-  </p>
-</section>
+                <a class="boton" href="#historia">
+                    Explorar la historia
+                </a>
+            </div>
 
-<footer>
-  <p>Intel 4004 · 1971</p>
-</footer>
-    <script type="module" src="script.js"></script>
-  </body>
+            <figure class="chip-portada">
+
+                <svg viewBox="0 0 400 300"
+                     role="img"
+                     aria-labelledby="titulo-chip descripcion-chip">
+
+                    <title id="titulo-chip">Ilustración del microprocesador Intel 4004</title>
+
+                    <desc id="descripcion-chip">
+                        Representación vectorial de un chip cuadrado con
+                        terminales metálicos y la inscripción Intel 4004.
+                    </desc>
+
+                    <defs>
+                        <linearGradient id="chipColor" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#d7b76a"/>
+                            <stop offset="100%" stop-color="#80602c"/>
+                        </linearGradient>
+                    </defs>
+
+                    <g stroke="#b9a36e" stroke-width="7">
+                        <path d="M100 55 V25 M130 55 V25 M160 55 V25 M190 55 V25 M220 55 V25 M250 55 V25 M280 55 V25"/>
+                        <path d="M100 245 V275 M130 245 V275 M160 245 V275 M190 245 V275 M220 245 V275 M250 245 V275 M280 245 V275"/>
+                        <path d="M75 80 H45 M75 110 H45 M75 140 H45 M75 170 H45 M75 200 H45 M305 80 H335 M305 110 H335 M305 140 H335 M305 170 H335 M305 200 H335"/>
+                    </g>
+
+                    <rect x="75" y="55" width="230" height="190"
+                          rx="13" fill="#c4a15d" stroke="#f2d99c" stroke-width="4"/>
+
+                    <rect x="91" y="70" width="198" height="160"
+                          rx="7" fill="url(#chipColor)" stroke="#72552a" stroke-width="3"/>
+
+                    <text x="190" y="135" text-anchor="middle"
+                          fill="#29251c" font-size="29" font-weight="bold">
+                        INTEL
+                    </text>
+
+                    <text x="190" y="174" text-anchor="middle"
+                          fill="#29251c" font-size="30" font-weight="bold">
+                        4004
+                    </text>
+
+                    <text x="190" y="202" text-anchor="middle"
+                          fill="#3d3020" font-size="12">
+                        MICROPROCESSOR
+                    </text>
+
+                </svg>
+
+                <figcaption>
+                    Ilustración vectorial original del Intel 4004.
+                </figcaption>
+
+            </figure>
+
+        </section>
+    </header>
+
+
+    <main id="contenido">
+
+        <!-- SECCION 1: INTRODUCCION -->
+
+        <section class="seccion introduccion" id="historia">
+
+            <p class="etiqueta">01 · CONTEXTO HISTÓRICO</p>
+
+            <h2>Antes del Intel 4004</h2>
+
+            <p>
+                Durante la década de 1960, los computadores eran equipos
+                grandes y costosos. Sus componentes electrónicos ocupaban
+                mucho espacio y realizar operaciones requería diferentes
+                circuitos integrados.
+            </p>
+
+            <p>
+                Al mismo tiempo, las calculadoras electrónicas comenzaban
+                a desarrollarse y necesitaban circuitos capaces de realizar
+                operaciones matemáticas de manera rápida y precisa.
+            </p>
+
+            <p>
+                En este contexto surgió la necesidad de integrar las
+                funciones de procesamiento en un espacio mucho más pequeño.
+                Esta necesidad impulsó el desarrollo del microprocesador.
+            </p>
+
+        </section>
+
+
+        <!-- SECCION 2: CREACION -->
+
+        <section class="seccion seccion-oscura" id="creacion">
+
+            <p class="etiqueta">02 · SU CREACIÓN</p>
+
+            <h2>¿Cómo nació el Intel 4004?</h2>
+
+            <p>
+                En abril de 1969, la empresa japonesa Busicom solicitó a Intel
+                el desarrollo de un conjunto de circuitos para su calculadora
+                de impresión Busicom 141-PF.
+            </p>
+
+            <p>
+                El ingeniero Marcian Hoff, conocido como Ted Hoff, propuso
+                una arquitectura más general que permitiera utilizar un
+                procesador programable en lugar de depender de numerosos
+                circuitos especializados.
+            </p>
+
+            <p>
+                Stanley Mazor colaboró en el desarrollo de la arquitectura.
+                Posteriormente, Federico Faggin dirigió el diseño del chip
+                y Masatoshi Shima, ingeniero de Busicom, también participó
+                en su desarrollo.
+            </p>
+
+            <p>
+                Finalmente, Intel anunció comercialmente el 4004 el
+                15 de noviembre de 1971.
+            </p>
+
+            <div class="datos-destacados">
+
+                <article class="dato">
+                    <strong>1969</strong>
+                    <span>Inicio del proyecto</span>
+                </article>
+
+                <article class="dato">
+                    <strong>1971</strong>
+                    <span>Lanzamiento comercial</span>
+                </article>
+
+                <article class="dato">
+                    <strong>4 bits</strong>
+                    <span>Arquitectura del procesador</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECCION 3: LINEA DE TIEMPO -->
+
+        <section class="seccion" id="cronologia">
+
+            <p class="etiqueta">03 · LÍNEA DE TIEMPO</p>
+
+            <h2>Un avance que cambió la informática</h2>
+
+            <div class="linea-tiempo">
+
+                <article class="evento">
+                    <span class="fecha">1969</span>
+                    <div>
+                        <h3>El encargo de Busicom</h3>
+                        <p>
+                            Busicom solicita a Intel el desarrollo de
+                            circuitos para una calculadora electrónica.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="evento">
+                    <span class="fecha">1970</span>
+                    <div>
+                        <h3>Desarrollo del diseño</h3>
+                        <p>
+                            El equipo de Intel avanza en una arquitectura
+                            basada en un procesador programable.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="evento">
+                    <span class="fecha">1971</span>
+                    <div>
+                        <h3>Nace el Intel 4004</h3>
+                        <p>
+                            El 15 de noviembre Intel anuncia la disponibilidad
+                            comercial del microprocesador.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="evento">
+                    <span class="fecha">1972</span>
+                    <div>
+                        <h3>Llega el Intel 8008</h3>
+                        <p>
+                            Intel presenta un procesador de 8 bits,
+                            continuando el desarrollo de esta tecnología.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECCION 4: CARACTERISTICAS -->
+
+        <section class="seccion seccion-oscura" id="caracteristicas">
+
+            <p class="etiqueta">04 · CARACTERÍSTICAS TÉCNICAS</p>
+
+            <h2>¿Qué tenía de especial?</h2>
+
+            <p>
+                El Intel 4004 integraba las funciones de una unidad central
+                de procesamiento (CPU) en un solo chip. Esto permitió
+                desarrollar dispositivos electrónicos más compactos.
+            </p>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <h3>4 bits</h3>
+                    <p>
+                        Procesaba información en grupos de cuatro bits.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>2.300</h3>
+                    <p>
+                        Contenía aproximadamente 2.300 transistores.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>740 kHz</h3>
+                    <p>
+                        Su frecuencia de reloj máxima era aproximadamente
+                        740 kilohertz.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>16 pines</h3>
+                    <p>
+                        Su encapsulado cerámico tenía 16 terminales.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECCION 5: FUNCIONAMIENTO -->
+
+        <section class="seccion" id="funcionamiento">
+
+            <p class="etiqueta">05 · COMPRENSIÓN COMPUTACIONAL</p>
+
+            <h2>¿Cómo funcionaba?</h2>
+
+            <p>
+                El Intel 4004 era el encargado de interpretar y ejecutar
+                instrucciones. Su funcionamiento se puede comprender
+                mediante cuatro etapas básicas:
+            </p>
+
+            <div class="pasos">
+
+                <article class="paso">
+                    <span>01</span>
+                    <h3>Buscar</h3>
+                    <p>
+                        Obtiene una instrucción almacenada en la memoria.
+                    </p>
+                </article>
+
+                <article class="paso">
+                    <span>02</span>
+                    <h3>Decodificar</h3>
+                    <p>
+                        Interpreta la instrucción para saber qué operación
+                        debe realizar.
+                    </p>
+                </article>
+
+                <article class="paso">
+                    <span>03</span>
+                    <h3>Ejecutar</h3>
+                    <p>
+                        Realiza la operación correspondiente, como un
+                        cálculo matemático o una operación lógica.
+                    </p>
+                </article>
+
+                <article class="paso">
+                    <span>04</span>
+                    <h3>Continuar</h3>
+                    <p>
+                        Avanza a la siguiente instrucción del programa.
+                    </p>
+                </article>
+
+            </div>
+
+            <h3>El conjunto MCS-4</h3>
+
+            <p>
+                El Intel 4004 también formaba parte de un sistema de
+                cuatro circuitos integrados que trabajaban en conjunto:
+            </p>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <caption>
+                        Componentes principales del sistema MCS-4
+                    </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Chip</th>
+                            <th scope="col">Función</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">4004</th>
+                            <td>Procesamiento de instrucciones.</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">4001</th>
+                            <td>Memoria ROM y puertos de entrada y salida.</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">4002</th>
+                            <td>Memoria RAM y puertos de salida.</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">4003</th>
+                            <td>Registro de desplazamiento para ampliar las salidas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+        <!-- SECCION 6: LIMITACIONES -->
+
+        <section class="seccion seccion-oscura" id="limitaciones">
+
+            <p class="etiqueta">06 · LIMITACIONES</p>
+
+            <h2>¿Qué no podía hacer?</h2>
+
+            <p>
+                Para su época, el Intel 4004 fue un gran avance, pero
+                tenía limitaciones importantes si lo comparamos con
+                los procesadores actuales.
+            </p>
+
+            <ul class="lista-limitaciones">
+                <li>
+                    Su arquitectura era de solamente 4 bits.
+                </li>
+                <li>
+                    Su capacidad de procesamiento era reducida frente
+                    a los procesadores modernos.
+                </li>
+                <li>
+                    Necesitaba otros circuitos para construir un sistema
+                    electrónico completo.
+                </li>
+                <li>
+                    Su capacidad de memoria era muy limitada.
+                </li>
+            </ul>
+
+            <p>
+                Estas limitaciones estaban relacionadas con la tecnología
+                disponible durante la década de 1970.
+            </p>
+
+        </section>
+
+
+        <!-- SECCION 7: LEGADO -->
+
+        <section class="seccion" id="legado">
+
+            <p class="etiqueta">07 · IMPORTANCIA Y LEGADO</p>
+
+            <h2>Una pequeña pieza, un gran cambio</h2>
+
+            <p>
+                El Intel 4004 demostró que era posible integrar una CPU
+                programable en un único chip comercial. Este avance
+                contribuyó al desarrollo de procesadores cada vez más
+                potentes y compactos.
+            </p>
+
+            <p>
+                Su importancia se encuentra en haber abierto nuevas
+                posibilidades para la informática, la electrónica y
+                el diseño de dispositivos programables.
+            </p>
+
+            <p>
+                Con el paso del tiempo, los microprocesadores evolucionaron
+                y comenzaron a utilizarse en computadores personales,
+                teléfonos, electrodomésticos y muchos otros dispositivos.
+            </p>
+
+            <div class="frase-final">
+                <p>
+                    "Una revolución tecnológica puede comenzar
+                    con un chip de apenas unos milímetros."
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- SECCION 8: FUENTES Y CREDITOS -->
+
+        <section class="seccion seccion-oscura" id="fuentes">
+
+            <p class="etiqueta">08 · BIBLIOGRAFÍA Y CRÉDITOS</p>
+
+            <h2>Fuentes de información</h2>
+
+            <p>
+                La información histórica y técnica de esta exposición
+                fue contrastada con las siguientes instituciones:
+            </p>
+
+            <ol class="bibliografia">
+
+                <li>
+                    <strong>Smithsonian National Museum of American History.</strong>
+                    <p>Ficha histórica del microprocesador Intel 4004.</p>
+                    <a href="https://www.si.edu/object/intel-4004-microprocessor:nmah_713495"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Consultar colección del Smithsonian
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Intel Corporation.</strong>
+                    <p>Historia del Intel 4004 y su desarrollo.</p>
+                    <a href="https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Consultar historia oficial de Intel
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Computer History Museum.</strong>
+                    <p>Historia de la integración de la CPU en un solo chip.</p>
+                    <a href="https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Consultar Computer History Museum
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Semiconductor History Museum of Japan.</strong>
+                    <p>Desarrollo del microprocesador de 4 bits y del conjunto MCS-4.</p>
+                    <a href="https://www.shmj.or.jp/english/pdf/ic/exhibi725E.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Consultar documento histórico
+                    </a>
+                </li>
+
+            </ol>
+
+            <h2>Créditos y reconocimiento de IA</h2>
+
+            <p>
+                Para la elaboración de este museo digital se utilizó
+                ChatGPT como herramienta de apoyo para organizar la
+                investigación, comprender conceptos técnicos y recibir
+                orientación en la programación.
+            </p>
+
+            <p>
+                La información fue contrastada con las fuentes
+                bibliográficas indicadas. El contenido, su revisión
+                y su presentación forman parte del trabajo del estudiante.
+            </p>
+
+            <p>
+                La ilustración del microprocesador de la portada fue
+                elaborada mediante SVG para este proyecto.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer class="pie-pagina">
+
+        <p>MUSEO DIGITAL DEL CURSO</p>
+
+        <p>Historia del Intel 4004 · 1971</p>
+
+        <a href="#inicio">Volver al comienzo ↑</a>
+
+    </footer>
+
+</body>
 </html>
