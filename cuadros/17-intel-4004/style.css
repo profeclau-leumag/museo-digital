@@ -531,6 +531,75 @@ tbody th {
     *::after {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
+       
+/* BOTONES DE INTERACTIVIDAD */
+
+.boton-tema,
+.boton-texto {
+    position: relative;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: var(--verde);
+    color: var(--fondo);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.boton-tema:hover,
+.boton-texto:hover {
+    background-color: var(--dorado);
+}
+
+/* MODO CLARO */
+
+body.modo-claro {
+    --fondo: #f0f4f5;
+    --fondo-secundario: #dce8e9;
+    --fondo-tarjeta: #ffffff;
+    --blanco: #172631;
+    --gris: #43545c;
+}
+
+body.modo-claro .encabezado {
+    background: #e2eeee;
+}
+
+body.modo-claro .menu a {
+    color: #172631;
+}
+
+body.modo-claro .pie-pagina {
+    background-color: #dce8e9;
+}
+
+/* TEXTO GRANDE */
+
+body.texto-grande p,
+body.texto-grande li,
+body.texto-grande td {
+    font-size: 1.2em;
+}
+
+/* BARRA DE PROGRESO */
+
+.barra-progreso {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    z-index: 1000;
+    background-color: transparent;
+}
+
+.progreso {
+    width: 0%;
+    height: 100%;
+    background-color: var(--verde);
+}
+
         animation-duration: 0.01ms !important;
     }
 
